@@ -26,6 +26,7 @@ Compared with ACK, the main changes are:
 - Built with [Neutron Clang](https://github.com/Neutron-Toolchains/clang-build-catalogue): a compiler for kernel builds that follows LLVM main every week. The default build is `06092026` (Clang 24)
 - Scheduling and I/O: copy prefetching, `clear_page()` alignment, a revised idle CPU scan order, shorter alarmtimer wakeups, and lower VFS cache pressure
 - Networking: TCP BBR by default, plus ipset, CAKE and additional netfilter targets
+- [LZ4](https://github.com/lz4/lz4) v1.11.1: the kernel's LZ4 and LZ4HC codecs are updated from upstream, ARM64 decompression uses a NEON decoder, and zram can use LZ4HC as its compression algorithm
 - NTSync: provides `/dev/ntsync` so Wine-based emulators such as Winlator can run Windows games faster
 - [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS): enables the kernel options needed to run lightweight Linux containers on Android
 - [Re:Kernel](https://github.com/Sakion-Team/Re-Kernel): tells userspace to thaw a frozen app when it receives a Binder transaction, a signal or network data; meant to be used with app-freezing ("tombstone") modules

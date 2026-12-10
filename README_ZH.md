@@ -26,6 +26,7 @@ Optimistic Kernel（乐观内核）基于 Android 通用内核（ACK）`android1
 - [Neutron Clang](https://github.com/Neutron-Toolchains/clang-build-catalogue) 构建：每周跟随 LLVM 主线更新的内核专用编译器，默认版本 `06092026`（Clang 24）
 - 调度与 I/O：拷贝预取、`clear_page()` 对齐、调整空闲 CPU 扫描顺序、缩短 alarmtimer 唤醒等待，并降低 VFS 缓存回收压力
 - 网络：默认 TCP BBR，加入 ipset、CAKE 和更多 netfilter 目标
+- [LZ4](https://github.com/lz4/lz4) v1.11.1：内核的 LZ4 与 LZ4HC 编解码器更新到上游版本，ARM64 上解压使用 NEON 解码器，zram 可选用 LZ4HC 作为压缩算法
 - NTSync：提供 `/dev/ntsync`，供 Winlator 等基于 Wine 的模拟器加速 Windows 游戏
 - [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS)：开启在 Android 上运行轻量 Linux 容器所需的内核选项
 - [Re:Kernel](https://github.com/Sakion-Team/Re-Kernel)：冻结的应用收到 Binder、信号或网络数据时通知用户态解冻，配合墓碑类模块使用
