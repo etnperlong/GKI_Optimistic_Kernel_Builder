@@ -41,7 +41,7 @@ Optimistic Kernel（乐观内核）基于 Android 通用内核（ACK）`android1
 | BakaSU | [`Baka-SU/BakaSU` `main`](https://github.com/Baka-SU/BakaSU/tree/main) |
 | FinaSU | [`LyraVoid/FinaSU` `master`](https://github.com/LyraVoid/FinaSU/tree/master) |
 
-除 KernelSU Next 外，所有内置 Root 的变体都内建 [SusFS](https://gitlab.com/simonpunk/susfs4ksu) v2.3.0；KernelSU Next 的 SusFS 不编入内核，由 KernelSU Next 在开机后动态加载。
+除 KernelSU Next 外，所有内置 Root 的变体都内建 [SusFS](https://gitlab.com/simonpunk/susfs4ksu) v2.4.0；KernelSU Next 的 SusFS 不编入内核，由 KernelSU Next 在开机后动态加载。
 
 ## 构建与适配
 

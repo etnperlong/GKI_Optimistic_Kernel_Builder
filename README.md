@@ -41,7 +41,7 @@ Each release ships the variants below. Vanilla is built straight from the `optim
 | BakaSU | [`Baka-SU/BakaSU` `main`](https://github.com/Baka-SU/BakaSU/tree/main) |
 | FinaSU | [`LyraVoid/FinaSU` `master`](https://github.com/LyraVoid/FinaSU/tree/master) |
 
-All root variants except KernelSU Next have [SusFS](https://gitlab.com/simonpunk/susfs4ksu) v2.3.0 built in. KernelSU Next keeps SusFS out of the kernel and loads it dynamically after boot.
+All root variants except KernelSU Next have [SusFS](https://gitlab.com/simonpunk/susfs4ksu) v2.4.0 built in. KernelSU Next keeps SusFS out of the kernel and loads it dynamically after boot.
 
 ## Building and adapting
 
