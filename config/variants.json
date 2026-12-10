@@ -27,13 +27,6 @@
       "manager_nightly": "https://nightly.link/Baka-SU/BakaSU/workflows/build-manager/main/Manager-release.zip"
     },
     {
-      "id": "sksu",
-      "branch": "optimistic+sksu",
-      "suffix": "-Optimistic+SKSU",
-      "root": "SukiSU-Ultra",
-      "manager_nightly": "https://nightly.link/SukiSU-Ultra/SukiSU-Ultra/workflows/build-manager/main/Manager.zip"
-    },
-    {
       "id": "fnsu",
       "branch": "optimistic+fnsu",
       "suffix": "-Optimistic+FNSU",

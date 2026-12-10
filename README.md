@@ -39,7 +39,6 @@ Each release ships the variants below. Vanilla is built straight from the `optim
 | KernelSU | [`tiann/KernelSU` `main`](https://github.com/tiann/KernelSU/tree/main) |
 | KernelSU Next | [`KernelSU-Next/KernelSU-Next` `dev`](https://github.com/KernelSU-Next/KernelSU-Next/tree/dev) |
 | BakaSU | [`Baka-SU/BakaSU` `main`](https://github.com/Baka-SU/BakaSU/tree/main) |
-| SukiSU-Ultra | [`SukiSU-Ultra/SukiSU-Ultra` `builtin`](https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/builtin) |
 | FinaSU | [`LyraVoid/FinaSU` `master`](https://github.com/LyraVoid/FinaSU/tree/master) |
 
 All root variants except KernelSU Next have [SusFS](https://gitlab.com/simonpunk/susfs4ksu) v2.3.0 built in. KernelSU Next keeps SusFS out of the kernel and loads it dynamically after boot.
